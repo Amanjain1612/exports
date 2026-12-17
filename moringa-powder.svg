@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Moringa leaf powder</title>
+  <desc id="desc">A bowl of green moringa powder with fresh moringa leaves on a warm natural background.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e9e7d8"/><stop offset="1" stop-color="#cbd3bd"/></linearGradient>
+    <linearGradient id="bowl" x2="0" y2="1"><stop stop-color="#b87e4c"/><stop offset="1" stop-color="#754b31"/></linearGradient>
+    <radialGradient id="powder"><stop stop-color="#9cad54"/><stop offset=".8" stop-color="#697d35"/><stop offset="1" stop-color="#485b2b"/></radialGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.8"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <path d="M0 620 Q340 560 650 620 T1200 590 V900 H0Z" fill="#b9b99d" opacity=".55"/>
+  <ellipse cx="617" cy="670" rx="330" ry="88" fill="#35402b" opacity=".2" filter="url(#shadow)"/>
+  <g fill="none" stroke="#62734b" stroke-width="15" stroke-linecap="round">
+    <path d="M89 520 Q255 321 477 254"/><path d="M1012 439 Q852 263 670 194"/><path d="M952 720 Q829 559 727 480"/>
+  </g>
+  <g fill="#718754">
+    <ellipse cx="178" cy="423" rx="72" ry="30" transform="rotate(-43 178 423)"/><ellipse cx="259" cy="343" rx="67" ry="28" transform="rotate(12 259 343)"/><ellipse cx="343" cy="302" rx="70" ry="29" transform="rotate(-35 343 302)"/><ellipse cx="388" cy="271" rx="63" ry="27" transform="rotate(22 388 271)"/>
+    <ellipse cx="906" cy="339" rx="70" ry="29" transform="rotate(39 906 339)"/><ellipse cx="828" cy="275" rx="66" ry="27" transform="rotate(-13 828 275)"/><ellipse cx="742" cy="236" rx="71" ry="29" transform="rotate(35 742 236)"/><ellipse cx="703" cy="211" rx="60" ry="25" transform="rotate(-22 703 211)"/>
+    <ellipse cx="878" cy="624" rx="67" ry="28" transform="rotate(43 878 624)"/><ellipse cx="809" cy="553" rx="66" ry="27" transform="rotate(-14 809 553)"/><ellipse cx="780" cy="496" rx="62" ry="26" transform="rotate(35 780 496)"/>
+  </g>
+  <g fill="#93a66d" opacity=".8"><ellipse cx="236" cy="373" rx="35" ry="13" transform="rotate(-43 236 373)"/><ellipse cx="861" cy="303" rx="34" ry="13" transform="rotate(39 861 303)"/><ellipse cx="831" cy="583" rx="34" ry="13" transform="rotate(43 831 583)"/></g>
+  <ellipse cx="600" cy="608" rx="295" ry="112" fill="#68442f"/>
+  <path d="M305 607 Q322 813 600 822 Q878 813 895 607Z" fill="url(#bowl)"/>
+  <path d="M343 684 Q600 757 857 684" fill="none" stroke="#d39b61" stroke-width="13" opacity=".65"/>
+  <ellipse cx="600" cy="602" rx="297" ry="112" fill="#d5b083"/>
+  <ellipse cx="600" cy="588" rx="250" ry="78" fill="url(#powder)"/>
+  <g fill="#b8c878" opacity=".72"><circle cx="466" cy="577" r="7"/><circle cx="529" cy="553" r="5"/><circle cx="623" cy="570" r="6"/><circle cx="709" cy="598" r="5"/><circle cx="557" cy="615" r="5"/><circle cx="663" cy="541" r="4"/><circle cx="748" cy="568" r="4"/><circle cx="421" cy="608" r="4"/></g>
+  <path d="M963 733 Q1019 690 1074 733 Q1018 777 963 733Z" fill="#718754"/><path d="M1027 734 Q1069 678 1123 697 Q1091 750 1027 734Z" fill="#839763"/>
+</svg>
