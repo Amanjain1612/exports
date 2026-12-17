@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ed">
+  <meta name="description" content="Explore a considered collection of Indian forest-grown botanicals, spices and pantry essentials.">
+  <title>Forest Essentials — Gifts from the forest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A little goodness from the wild — free shipping on orders over ₹999</div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Forest Essentials home">forest<span>essentials</span><small>WILD · GOOD · INDIAN</small></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#shop">Shop all</a><a href="#our-story">Our story</a><a href="#journal">The field notes</a>
+    </nav>
+    <button class="bag-button" id="bag-button" type="button" aria-label="Shopping bag, 0 items">Bag <span id="bag-count">0</span></button>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">ROOTED IN THE WILD · MADE WITH CARE</p>
+        <h1>Good things<br>grow <em>wild.</em></h1>
+        <p class="hero-description">A thoughtful collection of India's forest-grown botanicals, spices and pantry treasures — gathered close to nature.</p>
+        <a class="button button-dark" href="#shop">Explore the collection <span aria-hidden="true">↗</span></a>
+        <div class="hero-note"><span class="leaf-mark">✳</span> From forest to your everyday ritual</div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Fresh herbs, spices and forest ingredients arranged on a table">
+        <div class="hero-stamp"><span>GOODNESS<br>GROWN<br>IN INDIA</span><b>✳</b></div>
+        <span class="hero-caption">A closer kind of abundance</span>
+      </div>
+    </section>
+
+    <section class="promise-bar" aria-label="Our values">
+      <div><span>✳</span> Naturally nourishing</div><div><span>⌁</span> Thoughtfully sourced</div><div><span>♡</span> Rooted in community</div><div><span>◌</span> No fuss, just goodness</div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE GOOD STUFF</p><h2>From the forest floor</h2></div>
+        <p>Everyday ingredients with a story that starts in the wild.</p>
+      </div>
+      <div class="shop-controls">
+        <div class="category-filters" role="group" aria-label="Filter products by category">
+          <button class="filter-chip active" type="button" data-category="All">All <span>12</span></button>
+          <button class="filter-chip" type="button" data-category="Powders">Powders</button>
+          <button class="filter-chip" type="button" data-category="Spices">Spices</button>
+          <button class="filter-chip" type="button" data-category="Pantry">Pantry</button>
+          <button class="filter-chip" type="button" data-category="Herbs">Herbs</button>
+        </div>
+        <label class="search-box"><span class="sr-only">Search products</span><input id="product-search" type="search" placeholder="Find something good…"><span aria-hidden="true">⌕</span></label>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>No forest finds match that search. Try another word.</p>
+    </section>
+
+    <section class="story-banner" id="our-story">
+      <div class="story-photo" role="img" aria-label="Lush green forest canopy"></div>
+      <div class="story-copy"><p class="eyebrow">A GOOD PLACE TO BEGIN</p><h2>From the forest,<br>with <em>feeling.</em></h2><p>We celebrate the generous ingredients of India's forests and the people who know them best. Simple, useful, and close to nature — just as good food should be.</p><a href="#journal" class="text-link">A note from our roots <span>↗</span></a></div>
+    </section>
+
+    <section class="closing-note" id="journal"><span class="closing-star">✳</span><p>Goodness doesn't need to be complicated.</p><span>Grown wild. Chosen well. Shared with you.</span></section>
+  </main>
+  <footer class="site-footer">
+    <a class="wordmark footer-mark" href="#home">forest<span>essentials</span><small>WILD · GOOD · INDIAN</small></a>
+    <p>Small-batch inspiration from India's forest pantry.</p>
+    <div class="footer-bottom"><span>© 2025 Forest Essentials Market</span><span>Made for curious kitchens and everyday rituals.</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
